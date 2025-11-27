@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
-import { Users, Briefcase, Package, Calendar, Building2, UserCheck } from 'lucide-react';
+import { Users, Briefcase, Package, Calendar, Building2, UserCheck, BarChart3 } from 'lucide-react';
 import './Dashboard.css';
 
 function Dashboard({ user, onLogout }) {
@@ -41,6 +41,13 @@ function Dashboard({ user, onLogout }) {
       icon: Calendar,
       link: '/reservas',
       color: '#9f7aea',
+    },
+    {
+      title: 'Reportes',
+      description: 'Ver reportes y estadísticas',
+      icon: BarChart3,
+      link: '/reportes',
+      color: '#e53e3e',
     },
   ];
 

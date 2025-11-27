@@ -68,4 +68,11 @@ export const reservasService = {
   delete: (id) => api.delete(`/reservas/${id}`),
 };
 
+export const reportesService = {
+  getVentas: (params) => api.get('/reportes/ventas', { params }),
+  getPaquetesPopulares: () => api.get('/reportes/paquetes-populares'),
+  getClientes: (params) => api.get('/reportes/clientes', { params }),
+  getPendientes: () => api.get('/reportes/pendientes'),
+};
+
 export default api;
